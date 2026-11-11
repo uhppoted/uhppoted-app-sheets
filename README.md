@@ -1,6 +1,15 @@
 ![build](https://github.com/uhppoted/uhppoted-app-sheets/workflows/build/badge.svg)
 
 
+<div align="center">
+
+_The primary repository for this project is hosted on codeberg: https://codeberg.org/uhppoted/uhppoted-app-sheets_
+
+_The [github repository](https://github.com/uhppoted/uhppoted-app-sheets) will be kept up to date and maintained as a courtesy and for archival
+releases but please use _codeberg_ for reporting issues, etc._
+</div>
+
+
 # uhppoted-app-sheets
 
 ```cron```'able command line utility to transfer access control lists and events between a Google Sheets worksheet and a set of UHPPOTE UTO311-L0x access controllers.
